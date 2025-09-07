@@ -1,0 +1,41 @@
+# Ambiente virtual Python
+.venv/
+venv/
+ENV/
+env/
+
+# Arquivos de cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Logs e relatórios de execução do Robot Framework
+results/
+output.xml
+report.html
+log.html
+debug.log
+
+# Configurações de IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Playwright browsers locais
+**/.local-browsers/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de dependência lock (se não usar em prod)
+poetry.lock
+Pipfile.lock
+
+# Node (necessário para Browser library - Playwright)
+node_modules/
+package-lock.json
+yarn.lock

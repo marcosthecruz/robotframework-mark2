@@ -1,0 +1,52 @@
+Debugger listening on ws://127.0.0.1:56781/09c563c8-44bb-479a-86b0-2272ab6683c0
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+{"level":30,"time":"2025-09-06T22:58:37.436Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Listening on 127.0.0.1:56778"}
+(node:65252) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-09-06T22:58:38.464Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-06T22:58:38.909Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-09-06T22:58:38.909Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-06T22:58:38.909Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-06T22:58:38.923Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-09-06T22:58:38.924Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2025-09-06T22:58:38.924Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@a6f03d744a8ad7ddc253731e666dbc41\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=a3068ec5-65bd-46a1-b17f-d8eb2df4d437\"}"}
+{"level":30,"time":"2025-09-06T22:58:38.924Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Trace file: "}
+{"level":30,"time":"2025-09-06T22:58:38.929Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Setting default timeout for context context=1c44e311-3c79-48aa-8d0f-51226545b2a2 to 10000"}
+{"level":30,"time":"2025-09-06T22:58:38.929Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method newContext"}
+{"level":30,"time":"2025-09-06T22:58:38.929Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Changed active context: context=1c44e311-3c79-48aa-8d0f-51226545b2a2"}
+{"level":30,"time":"2025-09-06T22:58:38.936Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-06T22:58:38.936Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@a6f03d744a8ad7ddc253731e666dbc41\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=1c44e311-3c79-48aa-8d0f-51226545b2a2\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@dda10c2b5511b6a576d18c015f23bf5b\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=a3068ec5-65bd-46a1-b17f-d8eb2df4d437\"}"}
+{"level":30,"time":"2025-09-06T22:58:39.286Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-06T22:58:39.286Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Changed active page"}
+{"level":30,"time":"2025-09-06T22:58:39.925Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-06T22:58:39.939Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-06T22:58:39.940Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
+{"level":30,"time":"2025-09-06T22:58:39.963Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-06T22:58:39.970Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-06T22:58:39.970Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-09-06T22:58:39.975Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-06T22:58:39.981Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-06T22:58:39.981Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
+{"level":30,"time":"2025-09-06T22:58:40.080Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method click"}
+{"level":30,"time":"2025-09-06T22:58:53.613Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-06T22:58:53.613Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Strict mode is enabled, find Locator with css=.title in page."}
+{"level":30,"time":"2025-09-06T22:58:53.620Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-06T22:58:53.633Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.635Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.639Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.640Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.643Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.644Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.650Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.651Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.654Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Changed active context: context=1c44e311-3c79-48aa-8d0f-51226545b2a2"}
+{"level":30,"time":"2025-09-06T22:58:53.655Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Changing current active page: page=1c170e84-f92d-4bdb-9256-92f476cdcdd6"}
+{"level":30,"time":"2025-09-06T22:58:53.655Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Changed active page"}
+{"level":30,"time":"2025-09-06T22:58:53.662Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-09-06T22:58:53.683Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Removed page=a3df6912-e435-4141-8a42-16c98b740c9f from context=1c44e311-3c79-48aa-8d0f-51226545b2a2 page stack"}
+{"level":30,"time":"2025-09-06T22:58:53.698Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-09-06T22:58:53.708Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:53.708Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-06T22:58:55.848Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-09-06T22:58:56.012Z","pid":65252,"hostname":"MacBook-Pro-de-Sempre-2.local","msg":"End of node method closeAllBrowsers"}
